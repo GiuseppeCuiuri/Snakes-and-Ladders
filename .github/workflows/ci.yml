@@ -61,7 +61,7 @@ jobs:
           { head -n 1 "$csv"; grep ',io\.github\.giuseppecuiuri\.snakesandladders\.domain,' "$csv"; } \
             > domain-coverage.csv
       - name: Draw the badge from the JaCoCo report
-        uses: cicirello/jacoco-badge-generator@v2.12.1
+        uses: cicirello/jacoco-badge-generator@v2.13.0
         with:
           jacoco-csv-file: domain-coverage.csv
           coverage-label: domain coverage
